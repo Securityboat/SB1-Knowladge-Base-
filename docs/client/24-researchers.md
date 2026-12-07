@@ -37,6 +37,8 @@ To open it, click **Researchers** in the sidebar.
 
 Clicking a researcher opens their profile, which shows their headline, bio, skills, expertise areas, certifications, links, and track record on the platform.
 
+![Researcher profile — name and member-since date, points, rank, vulnerabilities and accuracy tiles, overview, priority breakdown, reported vulnerabilities by year, primary skills, target types, and hall of fame.](../images/V2_Images/client_researcher-profile.png)
+
 ---
 
 ## Troubleshooting
