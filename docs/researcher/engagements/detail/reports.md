@@ -98,4 +98,51 @@ If a report waits more than 3 days for client review, the client and TPM are rem
 
 ---
 
+## CERT-In and CREST audit engagements
+Some engagements are run as a **CERT-In** audit, a **CREST** assessment, or both. The title usually says so, for example *"Payments Switch CERT-In + CREST Audit"*. SecurityBoat staff turn this on when they create the engagement.
+
+**Your work does not change.** You write the narrative, complete coverage and submit for review exactly as on any other engagement. The audit type only adds extra pages and files that SecurityBoat staff handle.
+
+| Term | What it means |
+| :--- | :--- |
+| **CERT-In** | India's national cyber-security agency. A CERT-In audit ends with a **Safe-to-Host certificate** for the client and a data sheet sent to CERT-In. |
+| **CREST** | An international body for penetration-testing standards. A CREST engagement adds a **Sign-Off and Attestation** letter as the last page of the report. |
+
+![Reports tab as seen by the Lead Researcher on a CERT-In + CREST engagement.](../../../images/V2_Images/res_reports_certin.png)
+
+!!! note "What you see"
+    You see the report **preview**, including the CERT-In QR code on the cover and the CREST letter at the end. You do **not** see certificates, the Integrations tab, or the **Upload QR**, **Safe to Host** and **Metadata** buttons. Only SecurityBoat staff (TPM, CSM, admin) use those, and the platform blocks researchers from them.
+
+### The CREST letter
+The letter is added automatically as the last page and **cannot be edited** in **Edit narrative**. It contains:
+
+1. A **Disclaimer**.
+2. An **Attestation** with the test type, client, test dates, tested application, and the number of vulnerabilities by severity (Critical, High, Medium, Low). The names of the vulnerabilities are listed only when there are five or fewer kinds.
+3. The retest result: how many vulnerabilities were verified as resolved and how many are open. If no retest has happened, it says *"Retesting has not yet been performed."*
+4. The **Authorized Signatory** block (SecurityBoat's Founder & CEO) and SecurityBoat's contact details.
+
+If nothing at Critical, High, Medium or Low severity was found, the platform uses a shorter letter that says so.
+
+### What the letter takes from your work
+The letter is built from the platform data, so these details must be right before you submit:
+
+| Letter detail | Where it comes from | What you should check |
+| :--- | :--- | :--- |
+| Number of vulnerabilities by severity | Findings visible to the client | Severity is correct on every finding. **Informational** findings are not counted. Findings marked Duplicate or Not applicable are left out. |
+| Vulnerability names | **Vulnerability type** of each finding (or the title if the type is empty) | Each finding has a clear vulnerability type. |
+| Test dates | Actual start and end dates of the engagement, or the scheduled dates if there are no actual dates | The dates match when testing really happened. |
+| Tested application | Asset name, or the engagement title if there is no asset | The asset name is correct. |
+| Resolved and open counts | Finding status | After a retest, findings that were fixed are marked **Resolved**. |
+
+If something in the letter looks wrong, fix the finding, date or asset and click **Refresh** on the preview. You cannot edit the letter text itself.
+
+### What staff do for a CERT-In audit
+You do not do these steps, but they explain why files appear after you submit:
+
+1. From **Report review** to **Remediation**, staff fill in the CERT-In data sheet (an Excel file for CERT-In) using your findings, scope and team list.
+2. In **Remediation**, staff add the **CERT-In QR code** to the report cover. Because it is added late, the preview you saw earlier may not show it.
+3. Staff create the **Safe-to-Host certificate**, the CEO signs it, and staff upload the signed copy.
+4. When the report is **Final**, the client can download the signed certificate from the Reports tab.
+
+---
 ← Previous: [Analytics](analytics.md) | Next: [Edit Narrative →](edit-narrative.md)
